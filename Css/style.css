@@ -13,8 +13,7 @@ body {
     background-color: #f7f4f2;
     color: #30282b;
 }
-
-body { filter: invert(1); }
+ 
 
 a {
     text-decoration: none;
